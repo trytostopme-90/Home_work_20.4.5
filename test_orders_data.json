@@ -1,0 +1,8 @@
+{
+    "o_182416": { "date": "2023-07-01", "user_id": 101, "quantity": 5, "price": 29900 },
+    "o_100123": { "date": "2023-07-01", "user_id": 102, "quantity": 2, "price": 5000 },
+    "o_203456": { "date": "2023-07-02", "user_id": 101, "quantity": 10, "price": 12000 },
+    "o_304567": { "date": "2023-07-03", "user_id": 103, "quantity": 3, "price": 8000 },
+    "o_405678": { "date": "2023-07-03", "user_id": 102, "quantity": 1, "price": 1000 },
+    "o_506789": { "date": "2023-07-03", "user_id": 101, "quantity": 8, "price": 4000 }
+}
